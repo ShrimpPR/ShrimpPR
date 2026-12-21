@@ -17,7 +17,7 @@ I build interactive, polished interfaces where clean code meets careful UI/UX: m
 Full-stack by training, I'm gradually specializing in **frontend and creative development**, and I ship side projects that push both the tech and the design.
 
 - 🛠️ Currently building **TriNotch**, a native macOS app in Swift, and **Steam Trophy Tracker**, a Next.js PWA
-- 🎓 Studying at **EFREI Bordeaux**
+- 🎓 4th year student at **EFREI Bordeaux**
 - 🧭 Lately: Next.js App Router, Prisma, SwiftUI, and Astro for product sites
 
 ### Featured projects
